@@ -7,6 +7,10 @@
 <img src="./sunflower1.png">
 实物图
 <img src="./sunflower2.jpg">
+STL设计图
+<img src="./000.png">
+零件爆炸图
+<img src="./001.png">
 
 
 ## 复打
